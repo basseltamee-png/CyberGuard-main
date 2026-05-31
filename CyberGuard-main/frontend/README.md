@@ -7,7 +7,9 @@ hosting link , install dependencies, and run the development server:
 1-Hosting link https://app.netlify.com/projects/statuesque-dasik-d74bc8/overview
 
 2-cd CyberGuard
+
 3-npm install
+
 4-npm run dev
 
 Home Page
