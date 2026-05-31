@@ -1,4 +1,5 @@
-CyberGuard: CyberGuard is a web application designed to promote cyber awareness. It provides practical guidance on protecting personal data.
+CyberGuard: CyberGuard is a web application designed to promote cyber awareness.
+It provides practical guidance on protecting personal data.
 
  Setup Instructions
 Hosting Link:[](https://app.netlify.com/projects/statuesque-dasik-d74bc8/overview)
